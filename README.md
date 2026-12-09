@@ -15,7 +15,7 @@
 |---|---|
 | `index.html` | 인사 페이지. 제목, 소개 문장, 실습 4단계 목록, **인사 받기 버튼**(누를 때마다 다른 인사 문구와 누른 횟수 표시) |
 | `style.css` | 보라·청록 그라데이션 배경, 흰 카드, 버튼 효과(hover·키보드 포커스), 모바일 화면(480px 이하) 대응 |
-| GitHub 링크 | 저장소: (배포 후 기입) · 페이지: (배포 후 기입) |
+| GitHub 링크 | 저장소: https://github.com/kms5378/hello-vibecoding · 페이지: **https://kms5378.github.io/hello-vibecoding/** |
 
 - 외부 라이브러리, API 키, `.env` 파일이 필요 없는 정적 페이지입니다. `index.html`을 브라우저로 바로 열어도 동작합니다.
 
@@ -60,11 +60,11 @@ git init
 git add index.html style.css README.md docs/
 git commit -m "Hello VibeCoding 첫 페이지"
 git branch -M main
-git remote add origin https://github.com/<계정>/hello-vibecoding.git
+git remote add origin https://github.com/kms5378/hello-vibecoding.git
 git push -u origin main
 ```
 
-그다음 GitHub 저장소의 **Settings → Pages → Build and deployment**에서 Source를 `Deploy from a branch`, 브랜치를 `main` / `(root)`로 정하고 저장합니다. 1~2분 뒤 `https://<계정>.github.io/hello-vibecoding/`에서 열립니다.
+그다음 GitHub 저장소의 **Settings → Pages → Build and deployment**에서 Source를 `Deploy from a branch`, 브랜치를 `main` / `(root)`로 정하고 저장합니다. 1~2분 뒤 `https://kms5378.github.io/hello-vibecoding/`에서 열립니다. (이번에는 `gh` 명령으로 저장소 생성·push·Pages 설정을 했고, 약 1분 만에 배포되었습니다.)
 
 ## 4단계. 브라우저에서 확인
 
@@ -74,7 +74,9 @@ git push -u origin main
 | `style.css`가 적용되어 카드·그라데이션이 보인다 | 통과 (로컬) |
 | 버튼을 누르면 인사 문구와 횟수가 바뀐다 | 통과 (로컬, 위 화면은 1회 누른 상태) |
 | 브라우저 콘솔 오류 없음 | 통과 (로컬) |
-| GitHub Pages 주소에서 같은 화면이 보인다 | 배포 후 확인 |
+| GitHub Pages 주소에서 같은 화면이 보인다 | 통과 (2026-12-09, 버튼 2회 누른 화면 아래) |
+
+![GitHub Pages 배포 화면 (버튼을 두 번 누른 상태)](docs/screenshot_pages.jpg)
 
 ---
 
