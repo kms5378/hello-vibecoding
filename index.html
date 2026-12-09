@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI와 함께 만든 첫 페이지 - Hello VibeCoding">
+  <title>Hello VibeCoding</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <p class="badge">AI와 함께 만든 첫 페이지</p>
+    <h1>Hello <span class="accent">VibeCoding</span> 👋</h1>
+    <p class="lead">
+      코드를 한 줄씩 외워서 쓰는 대신, 만들고 싶은 것을 말로 설명하고
+      AI와 함께 고쳐 가며 완성한 인사 페이지입니다.
+    </p>
+
+    <ol class="steps">
+      <li><strong>1단계</strong> AI에게 "HTML로 간단한 인사 페이지 만들어줘"라고 요청</li>
+      <li><strong>2단계</strong> 에디터에서 문장을 고치고 버튼 추가를 요청</li>
+      <li><strong>3단계</strong> GitHub에 커밋하고 GitHub Pages로 배포</li>
+      <li><strong>4단계</strong> 브라우저에서 확인</li>
+    </ol>
+
+    <button id="greet-btn" class="btn" type="button">인사 받기</button>
+    <p id="message" class="message" aria-live="polite"></p>
+  </main>
+
+  <footer class="footer">
+    6-1-1 바이브코딩 실습 · 2026
+  </footer>
+
+  <script>
+    const messages = [
+      "반가워요! 바이브코딩의 세계에 오신 것을 환영합니다 🎉",
+      "말로 설명하면 AI가 코드로 바꿔 줍니다 ✨",
+      "작게 만들고, 확인하고, 다시 고치면 됩니다 🔁",
+      "이 페이지도 AI와 대화하며 만들었어요 🤖"
+    ];
+    let count = 0;
+    const button = document.getElementById("greet-btn");
+    const message = document.getElementById("message");
+
+    button.addEventListener("click", () => {
+      message.textContent = messages[count % messages.length];
+      count += 1;
+      button.textContent = `인사 받기 (${count})`;
+    });
+  </script>
+</body>
+</html>
